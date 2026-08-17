@@ -18,7 +18,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "check": "node --check lib/index.js && node --check lib/client.js"
+    "check": "node --check lib/index.js && node --check lib/client.js",
+    "test": "node smoke-test.mjs"
   },
   "keywords": [
     "dsh",
