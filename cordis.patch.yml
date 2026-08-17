@@ -1,0 +1,12 @@
+# dsh-plugin-mission-accomplished 的 bundle patch 层。
+# 只有在通过 `dsh plugin --profile <name> add` 安装（声明了 dsh.bundle）
+# 时才会被自动加入 profile 的 bundles 列表并生效。
+# 手动挂载方式（直接编辑 profile 的 cordis.patch.yml）不需要本文件。
+#
+# 注意：音频文件不随本插件分发（尊重音频版权）。请在你的 profile 的
+# cordis.patch.yml 里覆盖 soundFile（见 README「配置」一节）。
+- insert:
+    - id: mission-accomplished
+      name: dsh-plugin-mission-accomplished
+      config:
+        debug: false

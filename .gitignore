@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# builds (the repo ships prebuilt lib/; nothing to build on install)
+dist/
+out/
+
+# archives / temp
+*.zip
+*.tar.gz
+*.log
+
+# editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# secrets
+*.pem
+.env
+.env.*

@@ -1,0 +1,52 @@
+{
+  "name": "dsh-plugin-mission-accomplished",
+  "version": "1.0.0",
+  "description": "DSH dual-face plugin: plays a mission-accomplished WAV in the browser when an assistant turn completes, with an adjustable volume row in Settings",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/client.js"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "sound",
+    "audio",
+    "notification",
+    "mission-accomplished"
+  ],
+  "author": "Justin_Emils",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Justin6789/dsh-plugin-mission-accomplished.git"
+  },
+  "homepage": "https://github.com/Justin6789/dsh-plugin-mission-accomplished",
+  "bugs": {
+    "url": "https://github.com/Justin6789/dsh-plugin-mission-accomplished/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
