@@ -3,8 +3,9 @@
 # 时才会被自动加入 profile 的 bundles 列表并生效。
 # 手动挂载方式（直接编辑 profile 的 cordis.patch.yml）不需要本文件。
 #
-# 注意：音频文件不随本插件分发（尊重音频版权）。请在你的 profile 的
-# cordis.patch.yml 里覆盖 soundFile（见 README「配置」一节）。
+# 注意：音频文件不随本插件分发（尊重音频版权）。用户可在
+# 设置 → 通用设置 → 回答完成音效 里直接上传自定义音频；
+# 也可以用 soundFile 配置一个默认音效（见 README「配置」一节）。
 - insert:
     - id: mission-accomplished
       name: dsh-plugin-mission-accomplished
