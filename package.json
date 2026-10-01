@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-mission-accomplished",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "DSH dual-face plugin: plays a mission-accomplished WAV in the browser when an assistant turn completes, with an adjustable volume row in Settings",
   "private": true,
   "type": "module",
@@ -18,8 +18,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "check": "node --check lib/index.js && node --check lib/client.js",
-    "test": "node smoke-test.mjs"
+    "check": "node --check lib/index.js && node --check lib/client.js && node --check client-smoke-test.mjs",
+    "test": "node smoke-test.mjs && node client-smoke-test.mjs"
   },
   "keywords": [
     "dsh",

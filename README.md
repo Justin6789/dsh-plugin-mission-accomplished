@@ -37,6 +37,7 @@ dsh plugin --profile web add https://github.com/Justin6789/dsh-plugin-mission-ac
 
 - **不包含音频**：请使用你有权使用的音频（自制、免费授权、CC0 等）；上传的文件保存在 `$DSH_HOME/plugin-data/mission-accomplished/`，重启不丢
 - **原理**：回答完成事件触发浏览器播放；音量/开关/上传都在设置页完成，改这些**不需要重启**
+- **版本兼容**：同一份 client bundle 同时支持两代客户端的事件注册表——`0.1.0-rc.6` 的 `conversationEvents` 服务，以及 `0.2.0-rc.2` 起改名的 `uiConversation.events`。插件**不把版本专属服务写进 `inject`**：`0.2.0-rc.2` 已经没有 `conversationEvents`，硬注入会让插件永远 pending，而新版会把「entry 永远 pending」直接判定为 web boot 失败（表现为网页端起不来）。图标名同样跨版本回退（rc.6 的 `Icon*Outline16` / rc.2 的 `Icon*OutlineRegular`）。
 - **自动播放限制**：浏览器要求页面至少点击过一次才允许自动播放（点发送即是）；万一被拦截，下一次点击/按键时会自动补播
 
 ## 许可
